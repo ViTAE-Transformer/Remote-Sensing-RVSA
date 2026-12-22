@@ -357,7 +357,9 @@ If this repo is useful for your research, please consider citation
 
 ## Statement
 
-This project is under MIT licence. For any other questions please contact [di.wang at gmail.com](mailto:wd74108520@gmail.com) .
+Di Wang's independently authored contributions are licensed under [MITNC-1.0](LICENSE). Jointly authored material remains under the [original MIT license](LICENSES/MIT.txt). Third-party code, including [MAE](https://github.com/facebookresearch/mae/blob/main/LICENSE), retains its upstream terms.
+
+For any other questions please contact [di.wang at gmail.com](mailto:wd74108520@gmail.com) .
 
 ## References
 
